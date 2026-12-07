@@ -1,5 +1,10 @@
 # Anniversary UI — Garry’s Mod
 
+![Version](https://img.shields.io/badge/version-1.0%20Beta-0078D4?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square)
+![Game](https://img.shields.io/badge/game-Garry's%20Mod-009CDE?style=flat-square)
+![Status](https://img.shields.io/badge/status-Beta-orange?style=flat-square)
+
 ### Новый интерфейс. Знакомая игра. 20 лет Garry’s Mod.
 
 **Anniversary UI** — масштабная переработка интерфейса Garry’s Mod, посвящённая двадцатилетию игры. Проект сочетает современный дизайн, плавные анимации, удобную навигацию и дополнительные возможности управления, сохраняя привычный игровой процесс.
