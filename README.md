@@ -2,8 +2,6 @@
 
 [🇷🇺 Русский](README_RU.md) · [🇬🇧 English](README.md)
 
-![Anniversary UI — main menu](docs/images/main-menu.jpg)
-
 ![Version](https://img.shields.io/badge/version-1.0%20Beta-0078D4?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square)
 ![Game](https://img.shields.io/badge/game-Garry's%20Mod-009CDE?style=flat-square)
