@@ -23,12 +23,20 @@
 ## 📸 Скриншоты
 
 | Главное меню | Новая игра |
-|---|---|
-| ![Главное меню](docs/images/main-menu.png) | ![Новая игра](docs/images/new-game.png) |
-| **Браузер серверов** | **Дополнения** |
-| ![Серверы](docs/images/servers.png) | ![Дополнения](docs/images/addons.png) |
-| **Сохранения** | **Настройки** |
-| ![Сохранения](docs/images/saves.png) | ![Настройки](docs/images/settings.png) |
+| --- | --- |
+| ![Главное меню](https://i.imgur.com/MzOgSbE.jpeg) | ![Новая игра](https://i.imgur.com/ypENghe.jpeg) |
+
+| Браузер серверов | Аддоны |
+| --- | --- |
+| ![Браузер серверов](https://i.imgur.com/cWEofWr.jpeg) | ![Аддоны](https://i.imgur.com/UJ2WMnT.jpeg) |
+
+| Дубликаты | Сохранения |
+| --- | --- |
+| ![Дубликаты](https://i.imgur.com/WVrXRAp.jpeg) | ![Сохранения](https://i.imgur.com/aIIsft8.jpeg) |
+
+| Демонстрации
+| --- |
+| ![Demos](https://i.imgur.com/sVSyO4w.jpeg)
 
 ---
 
