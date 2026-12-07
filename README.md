@@ -1,6 +1,6 @@
 # Anniversary UI — Garry’s Mod
 
-[🇷🇺 Русский](README.md) · [🇬🇧 English](README_EN.md)
+[🇷🇺 Русский](EADME_RU.md) · [🇬🇧 English](README.md)
 
 ![Anniversary UI — main menu](docs/images/main-menu.jpg)
 
