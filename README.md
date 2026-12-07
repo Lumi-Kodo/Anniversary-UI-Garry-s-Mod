@@ -1,104 +1,115 @@
-<!-- Replace placeholder images and links before publishing. -->
-
 # Anniversary UI — Garry’s Mod
 
-![Anniversary UI](docs/images/banner.png)
+[🇷🇺 Русский](README.md) · [🇬🇧 English](README_EN.md)
+
+![Anniversary UI — главное меню](docs/images/main-menu.jpg)
 
 ![Version](https://img.shields.io/badge/version-1.0%20Beta-0078D4?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square)
 ![Game](https://img.shields.io/badge/game-Garry's%20Mod-009CDE?style=flat-square)
 ![Status](https://img.shields.io/badge/status-Beta-orange?style=flat-square)
 
-**New interface. Familiar game. 20 years of Garry’s Mod.**
+**Новый интерфейс. Знакомая игра. 20 лет Garry’s Mod.**
 
-Anniversary UI is a comprehensive redesign of the Garry’s Mod interface, celebrating the game's 20th anniversary (2006–2026). The project combines modern visuals, smooth animations, intuitive navigation, and additional management features while preserving the familiar gameplay experience.
+Anniversary UI — масштабная переработка интерфейса Garry’s Mod, посвящённая двадцатилетию игры (2006–2026). Проект сочетает современный дизайн, плавные анимации, удобную навигацию и дополнительные возможности управления, сохраняя привычный игровой процесс.
 
-[**Download the latest version**](https://github.com/OWNER/REPOSITORY/releases/latest) · [Report an issue](https://github.com/OWNER/REPOSITORY/issues)
+[**Скачать последнюю версию**](https://github.com/OWNER/REPOSITORY/releases/latest) · [Сообщить об ошибке](https://github.com/OWNER/REPOSITORY/issues)
 
-## 🎬 Video Showcase
+## 🎬 Видеодемонстрация
 
-[![Anniversary UI showcase](docs/images/video-preview.png)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Демонстрация Anniversary UI](docs/images/new-game.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-*Click the image to watch the interface showcase.*
+*Видеодемонстрация будет добавлена позже. Пока ссылка и превью временные.*
 
-## 📸 Screenshots
+## 📸 Скриншоты
 
-| Main Menu | New Game |
+*Скриншоты сделаны в версии 0.6.32 Alpha, предшествующей 1.0 Beta.*
+
+| Новая игра | Браузер серверов |
 | --- | --- |
-| ![Main Menu](docs/images/main-menu.png) | ![New Game](docs/images/new-game.png) |
-| **Server Browser** | **Addons** |
-| ![Server Browser](docs/images/servers.png) | ![Addons](docs/images/addons.png) |
-| **Saves** | **Settings** |
-| ![Saves](docs/images/saves.png) | ![Settings](docs/images/settings.png) |
+| ![Новая игра](docs/images/new-game.jpg) | ![Браузер серверов](docs/images/servers.jpg) |
 
-## ✨ Key Features
-
-- Completely redesigned main menu and transparent pause menu.
-- Three visual themes: Fusion, Classic, and Midnight.
-- A choice between the anniversary background and the original game slideshow.
-- Five transition effects, randomized transitions, adjustable duration, and an option to disable animations.
-- Responsive interface with a compact catalog mode.
-- Redesigned dockbar with colorful icons.
-- English and Russian localization for the mod interface.
-- Customizable interface sounds.
-- Automatic saving of preferences to a dedicated JSON file.
-- Support for the standard 64-bit Garry’s Mod branch without requiring Codec Fix.
-- Graphical installer and uninstaller.
-
-## 🕹️ Functionality
-
-| Section | Features |
+| Дополнения | Дубликаты |
 | --- | --- |
-| New Game | Map categories, search, favorites, gallery and list views, fullscreen previews, and game session settings. |
-| Server Browser | Game mode selection, search, filters, sorting, favorites, and server connection. |
-| Addons | Catalog, search, filters, bulk enabling and disabling, unsubscribing from selected addons, and presets. |
-| Dupes | Browse, search, and load duplications. |
-| Saves | Browse, search, and load saved games. |
-| Demos | Browse and play recorded demos. |
-| Anniversary UI Settings | Themes, backgrounds, animations, sounds, compact catalogs, and other appearance options. |
+| ![Дополнения](docs/images/addons.jpg) | ![Дубликаты](docs/images/dupes.jpg) |
 
-## 📦 Installation
+| Сохранения | Демонстрации |
+| --- | --- |
+| ![Сохранения](docs/images/saves.jpg) | ![Демонстрации](docs/images/demos.jpg) |
 
-**Requirements:** 64-bit Windows and the standard Steam version of Garry’s Mod.
+| Консоль и настройки игры | Настройки Anniversary UI |
+| --- | --- |
+| ![Консоль и настройки игры](docs/images/console.jpg) | ![Настройки Anniversary UI](docs/images/settings.jpg) |
 
-1. Download the archive from the [Releases](https://github.com/OWNER/REPOSITORY/releases) page.
-2. Close Garry’s Mod completely.
-3. Extract the archive to a separate folder.
-4. Run `Install.exe`.
-5. Verify the game installation path. Select the folder manually if necessary.
-6. Click **Install / Update** and wait for the operation to finish.
-7. Launch Garry’s Mod normally through Steam.
+
+## ✨ Основные особенности
+
+- Полностью переработанное главное меню и прозрачное меню паузы.
+- Три темы оформления: Fusion, Classic и Midnight.
+- Выбор юбилейного фона или оригинального слайд-шоу игры.
+- Пять эффектов перехода между разделами, случайный режим, настройка длительности и отключение анимаций.
+- Адаптивный интерфейс с компактным режимом каталогов.
+- Обновлённый докбар с цветными иконками.
+- Русская и английская локализации интерфейса мода.
+- Настраиваемые звуки интерфейса.
+- Автоматическое сохранение настроек в собственном JSON-файле.
+- Поддержка стандартной 64-битной ветки Garry’s Mod без обязательного Codec Fix.
+- Графические установщик и деинсталлятор.
+
+## 🕹️ Функционал
+
+| Раздел | Возможности |
+| --- | --- |
+| Новая игра | Категории карт, поиск, избранное, галерея и список, полноэкранный предпросмотр и параметры игровой сессии. |
+| Браузер серверов | Выбор игровых режимов, поиск, фильтры, сортировка, избранное и подключение к серверам. |
+| Дополнения | Каталог, поиск, фильтры, массовое включение и отключение, отписка от выбранных аддонов, пресеты. |
+| Дубликаты | Просмотр, поиск и загрузка дубликатов. |
+| Сохранения | Просмотр, поиск и загрузка сохранённых игр. |
+| Демонстрации | Просмотр каталога и запуск записанных демонстраций. |
+| Настройки Anniversary UI | Темы, фон, анимации, звуки, компактные каталоги и другие параметры оформления. |
+
+## 📦 Установка
+
+**Требования:** Windows x64, установленная стандартная версия Garry’s Mod в Steam.
+
+1. Скачайте архив со страницы [Releases](https://github.com/OWNER/REPOSITORY/releases).
+2. Полностью закройте Garry’s Mod.
+3. Распакуйте архив в отдельную папку.
+4. Запустите `Install.exe`.
+5. Проверьте путь к игре. При необходимости укажите папку вручную.
+6. Нажмите «Установить / обновить» и дождитесь завершения операции.
+7. Запустите Garry’s Mod обычным способом через Steam.
 
 > [!IMPORTANT]
-> Anniversary UI does not require Codec Fix (GModPatchTool), a separate game beta branch, or special launch options. The mod must be installed manually rather than through a Steam Workshop subscription.
+> Codec Fix (GModPatchTool), отдельная бета-ветка игры и специальные параметры запуска для Anniversary UI не требуются. Мод устанавливается вручную, а не через подписку в Steam Workshop.
 
-### Updating
+### Обновление
 
-Close the game, extract the new version, and run `Install.exe`. You do not need to uninstall the previous version first. User preferences are preserved.
+Закройте игру, распакуйте архив новой версии и запустите `Install.exe`. Предварительное удаление предыдущей версии не требуется. Пользовательские настройки сохраняются.
 
-### Uninstalling
+### Удаление
 
-Close the game, run `Uninstall.exe`, and confirm the removal. The uninstaller is designed to restore the original game interface while preserving user preferences and backups.
+Закройте игру, запустите `Uninstall.exe` и подтвердите удаление. Деинсталлятор предназначен для восстановления оригинального интерфейса игры с сохранением пользовательских настроек и резервных копий.
 
-## ⚙️ Settings Storage
+## ⚙️ Хранение настроек
 
-Anniversary UI settings are stored independently of the browser's local storage:
+Настройки Anniversary UI сохраняются отдельно от браузерного хранилища:
 
 ```text
 garrysmod/data/anniversary_ui/settings.json
 ```
 
-Installer logs are located in `%LOCALAPPDATA%\AnniversaryUI\InstallerLogs` (or in the TEMP directory if LOCALAPPDATA is unavailable).
+Журналы установщика находятся в `%LOCALAPPDATA%\AnniversaryUI\InstallerLogs` (или в TEMP, если LOCALAPPDATA недоступен).
 
-## ⚠️ Development Status
+## ⚠️ Статус разработки
 
-The project is currently in **1.0 Beta**. Bugs may occur, including compatibility issues following Garry’s Mod updates. The executable files are not digitally signed, so Windows SmartScreen may display a warning. Compilation and resource integrity have been checked; full testing of the current build on Windows and in-game is still required.
+Проект находится на стадии **1.0 Beta**. Возможны ошибки, в том числе после обновлений Garry’s Mod. EXE-файлы не имеют цифровой подписи, поэтому Windows SmartScreen может показать предупреждение. Компиляция и целостность ресурсов проверены; полноценная проверка текущей сборки в Windows и игре ещё необходима.
 
-If you encounter a problem, open an [Issue](https://github.com/OWNER/REPOSITORY/issues) and include the mod version, a description of the issue, steps to reproduce it, and screenshots or logs if available.
+При обнаружении проблемы создайте [Issue](https://github.com/OWNER/REPOSITORY/issues), указав версию мода, описание ошибки, способ воспроизведения и, по возможности, скриншоты или журнал.
 
 ---
 
-## 💙Happy 20th anniversary, Garry’s Mod!
+**С 20-летием, Garry’s Mod!**  
 **2006 — 2026**
 
-*Made by the community, for the community. An unofficial project not affiliated with Facepunch Studios or Valve.*
+*Создано сообществом для сообщества. Неофициальный проект, не связанный с Facepunch Studios или Valve.*
