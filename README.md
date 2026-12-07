@@ -98,7 +98,7 @@ If you encounter a problem, open an [Issue](https://github.com/OWNER/REPOSITORY/
 
 ---
 
-**💙Happy 20th anniversary, Garry’s Mod!**  
+## 💙Happy 20th anniversary, Garry’s Mod!
 **2006 — 2026**
 
 *Made by the community, for the community. An unofficial project not affiliated with Facepunch Studios or Valve.*
