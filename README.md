@@ -27,7 +27,7 @@ Anniversary UI — масштабная переработка интерфей�
 
 | Новая игра | Браузер серверов |
 | --- | --- |
-| ![Новая игра](docs/images/new-game.jpg) | ![Браузер серверов](docs/images/servers.jpg) |
+| ![Новая игра](https://i.imgur.com/MzOgSbE.jpeg) | ![Браузер серверов](docs/images/servers.jpg) |
 
 | Дополнения | Дубликаты |
 | --- | --- |
