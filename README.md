@@ -29,9 +29,9 @@ Anniversary UI is a comprehensive redesign of the Garry’s Mod interface, celeb
 | --- | --- |
 | ![Main menu](https://i.imgur.com/MzOgSbE.jpeg) | ![New game](https://i.imgur.com/ypENghe.jpeg) |
 
-| Server browser | Dupes |
+| Server browser | Addons |
 | --- | --- |
-| ![Server browser](https://i.imgur.com/cWEofWr.jpeg) | ![Dupes](docs/images/dupes.jpg) |
+| ![Server browser](https://i.imgur.com/cWEofWr.jpeg) | ![Addons](docs/images/dupes.jpg) |
 
 | Saves | Demos |
 | --- | --- |
