@@ -25,21 +25,21 @@ Anniversary UI is a comprehensive redesign of the Garry’s Mod interface, celeb
 
 *Screenshots were captured in version 0.6.32 Alpha, preceding 1.0 Beta.*
 
-| New Game | Server Browser |
+| Main menu | New game |
 | --- | --- |
-| ![New Game](docs/images/new-game.jpg) | ![Server Browser](docs/images/servers.jpg) |
+| ![Main menu](https://i.imgur.com/MzOgSbE.jpeg) | ![New game](https://i.imgur.com/ypENghe.jpeg) |
 
-| Addons | Dupes |
+| Server browser | Dupes |
 | --- | --- |
-| ![Addons](docs/images/addons.jpg) | ![Dupes](docs/images/dupes.jpg) |
+| ![Server browser](https://i.imgur.com/cWEofWr.jpeg) | ![Dupes](docs/images/dupes.jpg) |
 
 | Saves | Demos |
 | --- | --- |
-| ![Saves](docs/images/saves.jpg) | ![Demos](docs/images/demos.jpg) |
+| ![Saves](docs/images/saves.jpg) | ![Addons](https://i.imgur.com/UJ2WMnT.jpeg) |
 
-| Console and Game Options | Anniversary UI Settings |
+| Dupes | Demos |
 | --- | --- |
-| ![Console and Game Options](docs/images/console.jpg) | ![Anniversary UI Settings](docs/images/settings.jpg) |
+| ![Dupes](https://i.imgur.com/WVrXRAp.jpeg) | ![Addons](https://i.imgur.com/UJ2WMnT.jpeg) |
 
 
 ## ✨ Key Features
