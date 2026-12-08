@@ -13,22 +13,6 @@ Anniversary UI is a comprehensive redesign of the Garry’s Mod interface, celeb
 
 [**Download the latest version**](https://github.com/OWNER/REPOSITORY/releases/latest) · [Report an issue](https://github.com/OWNER/REPOSITORY/issues)
 
-## 🎬 Video Showcase
-
-<h2 align="center">🎬 Video Demonstration</h2>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Bf9P9zTmyZk">
-  </a>
-</p>
-
-<p align="center">
-  <b>▶ Watch the demonstration on YouTube</b>
-</p>
-
-
-
-
 ## 📸 Screenshots
 
 *Screenshots were captured in version 0.6.32 Alpha, preceding 1.0 Beta.*
