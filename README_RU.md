@@ -11,16 +11,6 @@
 
 [**Скачать последнюю версию**](https://github.com/OWNER/REPOSITORY/releases/latest)
 
----
-
-## 🎬 Видеодемонстрация
-
-[![Демонстрация Anniversary UI](docs/images/video-preview.png)](https://www.youtube.com/watch?v=VIDEO_ID)
-
-*Нажмите на изображение, чтобы посмотреть демонстрацию интерфейса.*
-
----
-
 ## 📸 Скриншоты
 
 | Главное меню | Новая игра |
