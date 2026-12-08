@@ -19,7 +19,6 @@ Anniversary UI is a comprehensive redesign of the Garry’s Mod interface, celeb
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Bf9P9zTmyZk">
-    <img src="https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg" width="850">
   </a>
 </p>
 
